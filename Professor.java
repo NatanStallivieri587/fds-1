@@ -1,5 +1,5 @@
 public class Professor {
-    //Natan XD
+ private String batata;
  private String nome;
  private int anosExperiencia;
  public Professor(String nome, int anosExperiencia) {
